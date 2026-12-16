@@ -1,6 +1,6 @@
 # Rapport TP – Mise en place du protocole SSH
 
-**Binôme : Karol Birane Fall et Oumy Traoré – L3 GLSI – 18 novembre 2026**
+**Binôme : Karol Birane Fall et Khadijatou Oumy Traoré – L3 GLSI – 18 novembre 2026**
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@
 | **Classe** | L3 GLSI |
 | **Module** | Services Réseaux Avancés |
 | **Enseignant** | Dr. GUEYE |
-| **Binôme** | Karol Birane Fall et Oumy Traoré |
+| **Binôme** | Karol Birane Fall et Khadijatou Oumy Traoré |
 | **Année** | 2026-2027 |
 
 ---
